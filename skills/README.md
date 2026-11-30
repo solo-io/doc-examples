@@ -18,7 +18,7 @@ npx skills add https://github.com/solo-io/doc-examples --skill istio-oss-ambient
 npx skills add https://github.com/solo-io/doc-examples --skill istio-enterprise-kubernetes --agent codex
 ```
 
-For Claude Code, use `--agent claude-code`. The installer places the selected complete folder in the project's skill directory. Installing a skill does not install the product.
+For Claude Code, use `--agent claude-code`. Keep `--skill` in the command: a full-depth scan also finds an unrelated `echo` example under `agentregistry/myskill`. The installer places the selected complete folder in the project's skill directory. Installing a skill does not install the product.
 
 The skills read current public documentation for the selected runtime. Keep each complete skill folder together if installing manually. No private repository or internal support system is required by a customer.
 

@@ -9,14 +9,14 @@
     "path": "skills/istio-enterprise-kubernetes",
     "commit": null,
     "state": "content-addressed",
-    "content_sha256": "298f1fa28542b45125e5750c279e2f2f5369cd40838abbf086ae76f91e9dfb27"
+    "content_sha256": "d72839ac276ad7dbf41bb8451596ed9943ab30ecb89a544ad6341070e85e7ae4"
   },
   "documentation": "https://docs.solo.io/istio/latest/",
   "files_sha256": {
-    "SKILL.md": "af01980c0b97537cc58b08873c7fcb8044a32a2e69b5508517aba87a73cf00d9",
-    "references/ambient.md": "374941d92ff1363109893eff2c8e2a290ba6e75afc1a8f3b01f8323a27070bda",
-    "references/sidecar.md": "0e9314413d5902bd1450afc23ed86db1c1cd252f74549a1a2fec350fc16d6b8a",
-    "references/sources.md": "05bea46f244fe6c16e7fcabfb3dce86e180f596cb8ceddb423691ba1d5c18390",
-    "references/verification.md": "7e1637afb3acf5b8ef27a308cf04135a72cff281354f9bde323bfff8a7925de7"
+    "SKILL.md": "6fdd0ec281103c1512d2482e1aba3b6ae23dbfbdd08c86f44f0b4f8435590f35",
+    "references/ambient.md": "4539b34efb84de67d07e1b07b6c14f84d9c9ecea46f6df7bade83a51f351c12a",
+    "references/sidecar.md": "3b070ad9605014aae45fa29fcb9fe24f7846b6b5c7842e5b05841a7f9d4434b4",
+    "references/sources.md": "6639f8445015beec48c18d93ccf7081e4a8bd4d67ee95d270fcad6bcef620e23",
+    "references/verification.md": "5b091a8cb04fefa42d9a20ff10e4e39b4de7a9961fc11a4ff437556e4019918d"
   }
 }
