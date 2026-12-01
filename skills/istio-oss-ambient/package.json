@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "name": "istio-oss-ambient",
+  "channel": "current",
+  "edition": "oss",
+  "mode": "ambient-kubernetes",
+  "source": {
+    "repository": "https://github.com/solo-io/doc-examples",
+    "path": "skills/istio-oss-ambient",
+    "commit": null,
+    "state": "content-addressed",
+    "content_sha256": "7f5886f8b43e283f83ffe9882a1586b63bb27fd0bac48d323ca1d12c2c009836"
+  },
+  "documentation": "https://ambientmesh.io/docs/",
+  "files_sha256": {
+    "SKILL.md": "b21b862b93f63276464bfe2293d1c058004abb3e84070b1e3eca95dc087825e1",
+    "references/deployment.md": "24f58c4e8ead4224dffc81bb5f167b17cad7d97a7fb7181067d29fc0b47cf822",
+    "references/sources.md": "b0788fe4496dd21314d858e7556ef46ed75be3f13c0e10c841da53700cfa63ff",
+    "references/verification.md": "f13b77f7deddc9e554c582ad606066790b476883520ade0410adab3d692179a1"
+  }
+}
