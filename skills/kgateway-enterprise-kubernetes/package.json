@@ -9,13 +9,13 @@
     "path": "skills/kgateway-enterprise-kubernetes",
     "commit": null,
     "state": "content-addressed",
-    "content_sha256": "04073be90bfe8e6358f07386a6282edbe677b68924e74f0e887093d78e1f6e6c"
+    "content_sha256": "5a0be7330a6019fff8f4ac741b1a3c8773dae2d0449612edefa1281dabc4a900"
   },
   "documentation": "https://docs.solo.io/kgateway/latest/",
   "files_sha256": {
-    "SKILL.md": "24922afbb2eff2d86c7902d2530d39ccdab83c255d0f6169badc8570a50d89e9",
-    "references/deployment.md": "f06eb81a74694a9b1db9801cab47d26d54e3c9e39743b3c88b362b15ca0324f0",
-    "references/sources.md": "a63f14b2a8d99e16dbc70c52e653dee8c2f9c2839f2b14e88bc11b780fe0bccc",
-    "references/verification.md": "b38a9d6137dcbd74b77f1514883fc0e0b92a89c76876290b22dc847475a0c635"
+    "SKILL.md": "71845d8a13e8b3630d5586f93e1a6b5f06b115cf9c4492be185669e3560d834f",
+    "references/deployment.md": "f1aa95ccba2658676158bcc50b83d3eaaaeeab620fbe9c51dc1e89128261b32e",
+    "references/sources.md": "fac1fc5ccbf473d342d309b5da3ff29bb220dfe9bb582c26035ab4a54d95a32b",
+    "references/verification.md": "06249e2bc275148e8498871d5728a4f48830e56ad32cd162afc3d47125f652c3"
   }
 }

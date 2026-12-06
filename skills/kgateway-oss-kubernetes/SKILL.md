@@ -1,6 +1,6 @@
 ---
 name: kgateway-oss-kubernetes
-description: Configure, deploy, troubleshoot, and verify open-source kgateway with Envoy and the Kubernetes Gateway API. Use for OSS API gateway work on Kubernetes; exclude Solo Enterprise resources and Agentgateway AI routing.
+description: Install, upgrade, configure, troubleshoot, and verify open-source kgateway (Envoy) with the Kubernetes Gateway API, including Helm installs, Gateways, HTTPRoutes, and TrafficPolicy features such as rate limiting and external auth. Use for OSS kgateway API gateway work on Kubernetes; not for Solo Enterprise for kgateway resources or Agentgateway LLM, MCP, or agent routing.
 ---
 
 # Open-source kgateway on Kubernetes
@@ -9,7 +9,7 @@ Help the customer reach a working, verifiable API traffic outcome using the OSS 
 
 ## Resolve the target
 
-For a change request, inspect the authorized project and cluster, prepare resources, apply permitted changes, and verify traffic. A request to draft or review stays at that scope. State **OSS kgateway | Envoy | Kubernetes context and namespaces | installed and proposed releases | Helm or GitOps owner** before a substantive change. Use explicit `kubectl --context` and Helm `--kube-context`; never infer the target from the current context. Preserve existing releases, CRDs, GatewayClasses, addresses, certificates, and routes unless the requested change requires modifying them.
+For a change request, inspect the authorized project and cluster, prepare resources, apply permitted changes, and verify traffic. A request to draft or review stays at that scope. State **OSS kgateway | Envoy | Kubernetes context and namespaces | installed and proposed releases | Helm or GitOps owner** before a substantive change. Use explicit `kubectl --context` and Helm `--kube-context`; never infer the target from the current context. Check the intended GatewayClass controller name: OSS uses `kgateway.dev/kgateway`, while Enterprise uses `solo.io/enterprise-kgateway`; both can coexist. Preserve existing releases, CRDs, GatewayClasses, addresses, certificates, and routes unless the requested change requires modifying them.
 
 This skill covers the Envoy-based kgateway API gateway. The [kgateway AI Gateway page](https://kgateway.dev/docs/envoy/latest/ai/index.md) directs LLM, MCP, and agent connectivity to agentgateway.dev. For such work, identify the requested runtime and use its documentation or an Agentgateway skill instead of inventing kgateway AI resources.
 
@@ -23,4 +23,4 @@ Read [deployment.md](references/deployment.md) for installation, route and polic
 
 ## Verify and hand over
 
-Read [verification.md](references/verification.md). Separate render/schema checks, Kubernetes admission and status, controller and proxy readiness, and observed requests. Test the requested allow, deny, route, or rate-limit outcome from a relevant client; an `Accepted` condition alone does not prove it. Return exact contexts, namespaces, versions, files, observed checks, unrun checks, source links, and a scoped rollback. Protect credentials and avoid exposing an administrative endpoint.
+Read [verification.md](references/verification.md). Separate render/schema checks, Kubernetes admission and status, controller and proxy readiness, and observed requests. Test the requested allow, deny, route, or rate-limit outcome from a relevant client; an `Accepted` condition alone does not prove it. Return exact contexts, namespaces, versions, files, observed checks, unrun checks, source links, and a scoped rollback. Protect credentials, including test keys that you create, and keep them out of the handover report. Avoid exposing an administrative endpoint.

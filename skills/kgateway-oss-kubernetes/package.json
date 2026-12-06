@@ -9,13 +9,13 @@
     "path": "skills/kgateway-oss-kubernetes",
     "commit": null,
     "state": "content-addressed",
-    "content_sha256": "238e1b90a7efb130e1427f67b2b4143098c779d82aa332cf5aca42931c29cc8a"
+    "content_sha256": "efb57c42826bf9822c9c188c7d88b73a3500031555ab2720ee1b617fb9e3fe68"
   },
   "documentation": "https://kgateway.dev/docs/envoy/latest/",
   "files_sha256": {
-    "SKILL.md": "5fdb2893bc75ef9e9d7a0833ac6f168093174689acd5f0846d8dd594068de352",
-    "references/deployment.md": "7522e6e147bb0e0859329f21512f2d17f222e997980014dff594c42c2586c889",
-    "references/sources.md": "5009b9483e9b1f5d4c412965e645ce9f84221d7f78253f9448f4c62fbe899667",
-    "references/verification.md": "2857397592bd00805aa64e97996b35adc9b1a00f0f9fe2d8310fb67b0cc253c4"
+    "SKILL.md": "0a55884c7fd848cfd81ccc14d418fc857179ef9defc2be6e55fceef74bc18294",
+    "references/deployment.md": "784345230393807967bfe1890dc1e225d9f1a80123ef757ddbe3a082be8a4533",
+    "references/sources.md": "4466fcc741e753d7426b08b5059c02a0f2d43eaa8816dd8e09ec6eac0d795e8d",
+    "references/verification.md": "3df35b8fe13c110cd67e65d948274dc25c45ff2be225d4adcd3c7eca51d784d2"
   }
 }
