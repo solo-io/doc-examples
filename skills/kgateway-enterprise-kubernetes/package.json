@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "name": "kgateway-enterprise-kubernetes",
+  "channel": "current",
+  "edition": "enterprise",
+  "mode": "kubernetes",
+  "source": {
+    "repository": "https://github.com/solo-io/doc-examples",
+    "path": "skills/kgateway-enterprise-kubernetes",
+    "commit": null,
+    "state": "content-addressed",
+    "content_sha256": "5a0be7330a6019fff8f4ac741b1a3c8773dae2d0449612edefa1281dabc4a900"
+  },
+  "documentation": "https://docs.solo.io/kgateway/latest/",
+  "files_sha256": {
+    "SKILL.md": "71845d8a13e8b3630d5586f93e1a6b5f06b115cf9c4492be185669e3560d834f",
+    "references/deployment.md": "f1aa95ccba2658676158bcc50b83d3eaaaeeab620fbe9c51dc1e89128261b32e",
+    "references/sources.md": "fac1fc5ccbf473d342d309b5da3ff29bb220dfe9bb582c26035ab4a54d95a32b",
+    "references/verification.md": "06249e2bc275148e8498871d5728a4f48830e56ad32cd162afc3d47125f652c3"
+  }
+}

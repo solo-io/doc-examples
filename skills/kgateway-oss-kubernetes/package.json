@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "name": "kgateway-oss-kubernetes",
+  "channel": "current",
+  "edition": "oss",
+  "mode": "kubernetes",
+  "source": {
+    "repository": "https://github.com/solo-io/doc-examples",
+    "path": "skills/kgateway-oss-kubernetes",
+    "commit": null,
+    "state": "content-addressed",
+    "content_sha256": "efb57c42826bf9822c9c188c7d88b73a3500031555ab2720ee1b617fb9e3fe68"
+  },
+  "documentation": "https://kgateway.dev/docs/envoy/latest/",
+  "files_sha256": {
+    "SKILL.md": "0a55884c7fd848cfd81ccc14d418fc857179ef9defc2be6e55fceef74bc18294",
+    "references/deployment.md": "784345230393807967bfe1890dc1e225d9f1a80123ef757ddbe3a082be8a4533",
+    "references/sources.md": "4466fcc741e753d7426b08b5059c02a0f2d43eaa8816dd8e09ec6eac0d795e8d",
+    "references/verification.md": "3df35b8fe13c110cd67e65d948274dc25c45ff2be225d4adcd3c7eca51d784d2"
+  }
+}
