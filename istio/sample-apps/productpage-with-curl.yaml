@@ -31,7 +31,7 @@ spec:
       terminationGracePeriodSeconds: 30
       containers:
       - name: productpage
-        image: docker.io/istio/examples-bookinfo-productpage-v1:1.15.0
+        image: registry.istio.io/release/examples-bookinfo-productpage-v1:1.15.0
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 9080
