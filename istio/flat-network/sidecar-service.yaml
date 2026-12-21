@@ -3,6 +3,11 @@
 # The sidecar proxy handles the cross-cluster communication
 ---
 apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: sidecar
+---
+apiVersion: v1
 kind: Service
 metadata:
   name: sidecar
@@ -32,6 +37,7 @@ spec:
         version: VERSION_PLACEHOLDER  # Will be replaced with v1 or v2
         sidecar.istio.io/inject: "true"  # Enable sidecar injection at pod level
     spec:
+      serviceAccountName: sidecar
       containers:
       - name: helloworld
         image: docker.io/istio/examples-helloworld-VERSION_PLACEHOLDER  # v1 for cluster-1, v2 for cluster-2
